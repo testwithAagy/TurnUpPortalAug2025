@@ -1,0 +1,20 @@
+{
+  "AppUrl": "http://horse.industryconnect.io/",
+  "Credentials": {
+    "Username": "hari",
+    "Password": "123123"
+  },
+  "TimeRecord": {
+    "Code": "TA-Programme",
+    "EditedCode": "TA-ProgrammeEdited",
+    "Description": "This is a description",
+    "EditedDescription": "This is an edited description",
+    "Price": "57",
+    "EditedPrice": "27"
+  },
+  "Timeouts": {
+    "Short": 5,
+    "Medium": 10,
+    "Long": 20
+  }
+}
